@@ -47,13 +47,13 @@ The Gemini requires a particular Magisk Manager versions to work properly but th
 * Flash to recovery
 
 ## 4. Install NetHunter
-* Download the nethunter beta image from here:
+* Download the NetHunter beta image from here:
 [http://http.re4son-kernel.com/downloads/gemini-nethunter/](http://http.re4son-kernel.com/downloads/gemini-nethunter/)
 * connect the Gemini PDA to your computer
-* transfer the nethunter image to the Gemini PDA
+* transfer the NetHunter image to the Gemini PDA
 * reboot the Gemini PDA into recovery via the "Official TWRP App" (TWRP Flash->Menu->Reboot-Reboot Recovery)
 * press "Install"
-* select the nethunter image
+* select the NetHunter image
 * swipe to confirm flash
 * reboot
 * start the "NetHunter" app
@@ -61,4 +61,4 @@ The Gemini requires a particular Magisk Manager versions to work properly but th
 * let setup finish
 * reboot
 
-# Enjoy Kali Nethunter on the Gemini PDA
+# Enjoy Kali NetHunter on the Gemini PDA
