@@ -10,7 +10,7 @@ The Gemini PDA ships with a non-rooted Android image which needs to be replaced.
 Either install the "Pentester Pro" image with rooted Android and Kali Linux partitions as detailed here:
 [https://docs.kali.org/kali-on-arm/kali-linux-gem-pda](https://docs.kali.org/kali-on-arm/kali-linux-gem-pda)
 
-Or create you own image if you prefer a different partition layout:
+or create you own image if you prefer a different partition layout:
 [http://support.planetcom.co.uk/index.php/Linux_Flashing_Guide](http://support.planetcom.co.uk/index.php/Linux_Flashing_Guide)
 
 Reboot the newly imaged Gemini into Android and:
