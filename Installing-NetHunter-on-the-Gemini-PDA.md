@@ -61,4 +61,10 @@ The Gemini requires a particular Magisk Manager versions to work properly but th
 * let setup finish
 * reboot
 
-# Enjoy Kali NetHunter on the Gemini PDA
+### Enjoy Kali NetHunter on the Gemini PDA
+
+## Current status
+* HID attacks are not yet supported. The drivers are still being worked on.
+* Searchsploit is not fully working yet.
+
+Please help with the development by submitting issues and pull requests. We much appreciate it.
