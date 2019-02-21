@@ -65,6 +65,6 @@ The Gemini requires a particular Magisk Manager versions to work properly but th
 
 ## Current status
 * HID attacks are not yet supported. The drivers are still being worked on.
-* Searchsploit is not fully working yet.
+* SearchSploit is not fully working yet.
 
 Please help with the development by submitting issues and pull requests. We much appreciate it.
