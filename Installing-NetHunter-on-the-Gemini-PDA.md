@@ -56,7 +56,6 @@ The Gemini requires a particular Magisk Manager versions to work properly but th
 * select the nethunter image
 * swipe to confirm flash
 * reboot
-
 * start the "NetHunter" app
 * click "allow" seven times and allow root access
 * let setup finish
