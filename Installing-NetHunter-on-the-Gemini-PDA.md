@@ -1,7 +1,7 @@
 # From unpacking to running NetHunter in 4 steps:
 
 1. Flash stock rooted Android image
-2. Run Magisk Manager to finish rooting process
+2. Run Magisk Manager to finish the rooting process
 3. Install TWRP recovery
 4. Install NetHunter
 
@@ -20,7 +20,7 @@ Reboot the newly imaged Gemini into Android and:
 * Update all apps
 
 
-## 2. Run Magisk Manager to finish rooting process
+## 2. Run Magisk Manager to finish the rooting process
 * Run the "Magisk Manager" app and follow the prompts to update the app  
   
 Sometimes the magisk version shipped with an android image is not compatible with the latest version of the magisk manager which will require a little workaround.  
