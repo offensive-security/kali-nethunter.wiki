@@ -20,15 +20,18 @@ Reboot the newly imaged Gemini into Android and:
 * Update all apps
 
 
-## 2. (Re-)install Magisk Manager to finish root
-The Gemini requires a particular Magisk Manager versions to work properly but the build in app shortcut installs the latest version, which is incompatible. Let's install the proper version manually:
+## 2. Run Magisk Manager to finish rooting process
+* Run the "Magisk Manager" app and follow the prompt to update the app
+Sometimes the magisk version shipped with an android image is not compatible with the latest version of the magisk manager which will require a little workaround.  
+If you are prompted with an error message that "Magisk Manager" is incompatible ith the installed version of "Magisk", downgrade the manager app, upgrade magisk via TWRP, and upgrade the manager app again like this:  
 * uninstall the existing Magisk Manager
 * download Magisk Manager v6.1.0 from [https://github.com/topjohnwu/Magisk/releases](https://github.com/topjohnwu/Magisk/releases)
 * goto "security" settings and turn on "allow installation of apps from unkown sources"
 * install magisk manager apk from the download folder
-* open Magisk Manager, say "no" to update and disable "Check Updates" in settings
-* Exit Magisk Manager
-
+* open Magisk Manager, say "no" to update
+* exit Magisk Manager
+* Download the latest version of "Magisk" (not "Magisk Manager") from [https://github.com/topjohnwu/Magisk/releases](https://github.com/topjohnwu/Magisk/releases)
+* Continue with the installation of TWRP and install the new magisk version via TWRP when convenient. Once installed open the "Magisk Manager" app and follow the prompts to update the app
 
 ## 3. Install TWRP recovery
 * install the "Official TWRP App" from Playstore
