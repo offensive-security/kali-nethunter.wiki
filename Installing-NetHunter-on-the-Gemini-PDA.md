@@ -21,7 +21,7 @@ Reboot the newly imaged Gemini into Android and:
 
 
 ## 2. Run Magisk Manager to finish rooting process
-* Run the "Magisk Manager" app and follow the prompt to update the app  
+* Run the "Magisk Manager" app and follow the prompts to update the app  
   
 Sometimes the magisk version shipped with an android image is not compatible with the latest version of the magisk manager which will require a little workaround.  
 If you are prompted with an error message that "Magisk Manager" is incompatible with the installed version of "Magisk", downgrade the manager app, upgrade magisk via TWRP, and upgrade the manager app again like this:  
