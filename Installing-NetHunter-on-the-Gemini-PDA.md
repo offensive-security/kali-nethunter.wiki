@@ -1,3 +1,4 @@
+![](https://re4son-kernel.com/wp-content/uploads/NetHunter-Gemini_small.jpg)
 # From unpacking to running NetHunter in 4 steps:
 
 1. Flash stock rooted Android image
