@@ -11,8 +11,9 @@ The Gemini PDA ships with a non-rooted Android image which needs to be replaced.
 Either install the "Pentester Pro" image with rooted Android and Kali Linux partitions as detailed here:
 [https://docs.kali.org/kali-on-arm/kali-linux-gem-pda](https://docs.kali.org/kali-on-arm/kali-linux-gem-pda)
 
-or create your own image if you prefer a different partition layout:
-[http://support.planetcom.co.uk/index.php/Linux_Flashing_Guide](http://support.planetcom.co.uk/index.php/Linux_Flashing_Guide)
+~~or create your own image if you prefer a different partition layout:
+[http://support.planetcom.co.uk/index.php/Linux_Flashing_Guide](http://support.planetcom.co.uk/index.php/Linux_Flashing_Guide)~~  
+**Note:** The official partition tool does not offer a rooted android image at the time of writing (26/02/2019). The image advertised as rooted is the same as the non-rooted version.  
 
 Reboot the newly imaged Gemini into Android and:
 * Configure the keyboard
@@ -31,9 +32,11 @@ If you are prompted with an error message that "Magisk Manager" is incompatible 
 * goto "security" settings and turn on "allow installation of apps from unkown sources"
 * install magisk manager apk from the download folder
 * open Magisk Manager, say "no" to update
+* disable "Check Updates" in "Settings"
 * exit Magisk Manager
-* Download the latest version of "Magisk" (not "Magisk Manager") from [https://github.com/topjohnwu/Magisk/releases](https://github.com/topjohnwu/Magisk/releases)
-* Continue with the installation of TWRP and install the new magisk version via TWRP when convenient. Once installed open the "Magisk Manager" app and follow the prompts to update the app
+* ~~Download the latest version of "Magisk" (not "Magisk Manager") from [https://github.com/topjohnwu/Magisk/releases](https://github.com/topjohnwu/Magisk/releases)~~
+* ~~Continue with the installation of TWRP and install the new magisk version via TWRP when convenient. Once installed open the "Magisk Manager" app and follow the prompts to update the app~~  
+Note: Newer versions of Magisk seem to be breaking auto rotation. Let's stick with the previous version for now.
 
 ## 3. Install TWRP recovery
 * install the "Official TWRP App" from Playstore
