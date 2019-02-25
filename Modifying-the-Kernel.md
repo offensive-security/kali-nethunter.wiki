@@ -83,6 +83,12 @@ Navigate to _Device Drivers_ -> _Multimedia_ -> _DVB/ATSC adapters_ -> _Customiz
 
 ![RTL-SDR](http://i.imgur.com/KPFo66j.png)
 
+### USB Modem - CDC ACM support is required for Proxmark and similar devices
+
+Navigate to _Device Drivers_ -> _USB support_ and select the option "USB Modem (CDC ACM) support:
+
+![CDC_ACM](https://user-images.githubusercontent.com/12821486/53321772-7de54600-392d-11e9-9aae-e09954e5d9a1.png)
+
 ## Save and Rebuild
 
 ![http://i.imgur.com/fwqE6m8.png](http://i.imgur.com/fwqE6m8.png)
