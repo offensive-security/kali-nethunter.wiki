@@ -15,6 +15,8 @@
 * @[fattire](https://twitter.com/fat__tire)
 * @[kalilinux](https://twitter.com/kalilinux)
 * @[jcadduono](https://github.com/jcadduono)
+* @[kimocoder](https://twitter.com/kimocoder)
+* @[re4son](https://twitter.com/re4sonkernel)
 * And the [community](https://github.com/offensive-security/kali-nethunter/graphs/contributors)!
 
 ###NetHunter Community
